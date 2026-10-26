@@ -17,6 +17,3 @@ Sempre tento aplicar o que estudo em projetos práticos. Alguns dos meus trabalh
 *   **Ciência da Computação** – UTFPR (Em andamento)
 *   **Inglês:** Intermediário (Boa leitura e facilidade para consumir documentação técnica)
 
-📫 **Vamos conversar?**
-Estou sempre aberto a feedbacks, trocas de conhecimento e novas oportunidades.
-*   **E-mail:** [kauan.augusto.dev@gmail.com](mailto:kauan.augusto.dev@gmail.com)
