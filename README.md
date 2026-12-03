@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kauan</h1>
+<h1 align="center">Oi 👋, eu sou o Kauan</h1>
 <h3 align="center">Estudante de Ciência da Computação (UTFPR)</h3>
 
 - Estudando backend com **Java, Spring Boot e SQL**
