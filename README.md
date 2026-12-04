@@ -9,4 +9,4 @@
 
 ## Fale comigo
 
-[E-mail](mailto:kauan.augusto.dev@gmail.com)
+📫 [kauan.augusto.dev@gmail.com](mailto:kauan.augusto.dev@gmail.com)
