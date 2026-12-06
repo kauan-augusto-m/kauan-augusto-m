@@ -1,12 +1,10 @@
-![Cabeçalho animado](https://gitshine.com/typing?lines=Oi,+eu+sou+o+Kauan+%F0%9F%91%8B;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+na+UTFPR&style=hero)
+### Oi, eu sou o Kauan 👋
 
-- 🌱 Estou aprendendo backend com Java, Spring Boot e SQL
-- 💬 Pergunte-me sobre C e Python
+Estudante de Ciência da Computação na UTFPR.
 
-## Tecnologias que eu uso
+- 🌱 Estudando backend com **Java**, **Spring Boot** e **SQL**
+- 💬 Experiência com **C**, **Python** e desenvolvimento web
 
-![Tecnologias](https://gitshine.com/skills?i=c,python,react,git,html,css)
-
-## Fale comigo
+![Tecnologias](https://gitshine.com/skills?i=c,python,java,git,html,css)
 
 📫 [kauan.augusto.dev@gmail.com](mailto:kauan.augusto.dev@gmail.com)
