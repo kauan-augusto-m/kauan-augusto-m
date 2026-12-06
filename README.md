@@ -7,4 +7,5 @@ Estudante de Ciência da Computação na UTFPR.
 
 ![Tecnologias](https://skillicons.dev/icons?i=c,python,java,git,html,css)
 
+🔗 [LinkedIn](https://www.linkedin.com/in/kauan-augusto-oliveira-martins-47021b239/)  
 📫 [kauan.augusto.dev@gmail.com](mailto:kauan.augusto.dev@gmail.com)
